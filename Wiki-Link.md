@@ -1,0 +1,1 @@
+All relevant information is currently stored here: https://docs.google.com/document/d/1xxvujNZyPphIEHeqnHIYupWn2uOjiTD1bBS-7-xgPeQ/edit
